@@ -1,0 +1,158 @@
+.RecommendationDisplay {
+  margin-top: 2rem;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.recommendation-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.recommendation-icon {
+  font-size: 3rem;
+}
+
+.recommendation-title {
+  flex: 1;
+}
+
+.recommendation-title h3 {
+  font-size: 1.75rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.recommendation-query {
+  font-size: 1rem;
+  color: #666;
+  font-style: italic;
+}
+
+.recommendation-content {
+  background: linear-gradient(135deg, #667eea08 0%, #764ba208 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid rgba(102, 126, 234, 0.15);
+  line-height: 1.8;
+  font-size: 1.05rem;
+  color: #333;
+  white-space: pre-wrap;
+}
+
+.recommendation-content p {
+  margin-bottom: 1rem;
+}
+
+.recommendation-content p:last-child {
+  margin-bottom: 0;
+}
+
+.recommendation-content strong {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.recommendation-footer {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.recommendation-timestamp {
+  font-size: 0.9rem;
+  color: #999;
+}
+
+.recommendation-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.action-button {
+  padding: 0.625rem 1.25rem;
+  border: 2px solid #667eea;
+  background: white;
+  color: #667eea;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.action-button:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.action-button.primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+}
+
+.action-button.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+@media (max-width: 768px) {
+  .recommendation-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .recommendation-icon {
+    font-size: 2.5rem;
+  }
+  
+  .recommendation-title h3 {
+    font-size: 1.5rem;
+  }
+  
+  .recommendation-content {
+    padding: 1.5rem;
+    font-size: 1rem;
+  }
+  
+  .recommendation-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .recommendation-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+  
+  .action-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
